@@ -1,0 +1,13 @@
+name: mlops-project
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+      - mlflow==2.22.1
+      - scikit-learn
+      - pandas
+      - boto3
+      - tensorflow[and-cuda]==2.17.0
